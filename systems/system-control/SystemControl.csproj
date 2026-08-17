@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Jarvis.SystemControl</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Needed for actual screen capture (Graphics.CopyFromScreen) — the
+         TODO this was left dependency-free for until the feature was real. -->
+    <PackageReference Include="System.Drawing.Common" Version="8.0.*" />
+  </ItemGroup>
+
+</Project>

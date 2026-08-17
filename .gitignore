@@ -1,0 +1,15 @@
+orchestrator/.env.local
+orchestrator/credentials/
+orchestrator/*.db
+orchestrator/.venv/
+orchestrator/voices/
+orchestrator/data/watchlist.json
+orchestrator/screenshots/
+dashboard/node_modules/
+dashboard/dist/
+systems/*/bin/
+systems/*/obj/
+systems/files-projects/*.exe
+*.pyc
+__pycache__/
+dashboard/tsconfig.tsbuildinfo
